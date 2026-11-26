@@ -2,160 +2,219 @@
 
 const TEXT = {
   en: {
-    'meta.title': 'Anderson Costa — Embedded Software and Field Systems',
-    'meta.description': 'Anderson Costa has worked in software development since 1997, focusing on firmware, embedded systems, and CAN, J1939, and ISOBUS networks. Author of Fundamentos de CAN, J1939 e ISOBUS.',
-    'nav.label': 'Primary navigation', 'nav.home': 'Arcostasi — home', 'nav.menu': 'Menu', 'nav.close': 'Close menu',
-    'nav.about': 'About', 'nav.book': 'Book', 'nav.projects': 'Projects', 'nav.contact': 'Contact',
+    'meta.title': 'Anderson Costa — Embedded software',
+    'meta.description': 'Anderson Costa, embedded software developer at AR2 Labs. Firmware, vehicle networks, and author of Fundamentos de CAN, J1939 e ISOBUS.',
+    'nav.label': 'Primary navigation',
+    'nav.home': 'Arcostasi — home',
+    'nav.skip': 'Skip to content',
+    'nav.menu': 'Menu',
+    'nav.close': 'Close',
+    'nav.about': 'About',
+    'nav.projects': 'Projects',
+    'nav.book': 'Book',
+    'nav.contact': 'Contact',
     'language.label': 'Language',
-    'hero.kicker': 'Embedded software developer · Technical author',
-    'hero.subtitle': 'Embedded software for machines at work in the field.',
-    'hero.summary': 'Firmware, electronics, and communication networks for agricultural and industrial automation. Software developer since 1997, based in Maringá, Paraná, Brazil.',
-    'hero.bookCta': 'Explore the book', 'hero.projectsCta': 'Selected projects',
-    'about.kicker': 'Engineering in practice', 'about.title': 'From signal to machine.',
-    'about.summary': 'My work connects firmware, electronics, and application software. The focus is on reliable systems and communication between tractors, implements, and industrial equipment.',
-    'about.areas': 'Technical focus areas', 'about.layerTitle': 'Physical layer',
-    'about.layerBody': 'Differential signals, bus timing, and instrument-based diagnostics.',
-    'about.protocolTitle': 'Protocols', 'about.protocolBody': 'CAN, SAE J1939, and ISOBUS (ISO 11783), from arbitration to message interpretation.',
-    'about.embeddedTitle': 'Embedded systems', 'about.embeddedBody': 'C/C++ firmware, microcontrollers, real-time software, and equipment integration.',
-    'book.kicker': 'Technical reference · First edition · 2026',
-    'book.subtitle': 'From bits to diagnostics in agricultural tractors and implements',
-    'book.summary': 'A practical guide to the networks that connect tractors and implements: from the CAN physical layer to SAE J1939 and ISOBUS, with exercises and diagnostic case studies.',
-    'book.details': 'Book details', 'book.pages': 'pages', 'book.chapters': 'chapters', 'book.exercises': 'exercises',
-    'book.cases': 'diagnostic cases', 'book.siteCta': 'Visit the book website', 'book.sampleCta': 'Read a free sample',
-    'book.coverLink': 'Open the official book website', 'book.coverAlt': 'Cover of Fundamentos de CAN, J1939 e ISOBUS',
-    'projects.kicker': 'Selected work', 'projects.title': 'Projects', 'projects.all': 'All repositories',
-    'projects.torquebus': 'An open workbench for automotive networks: CAN capture, DBC decoding, diagnostics, simulation, and dashboards.',
-    'projects.avr': 'An offline Arduino simulator with a visual circuit editor, peripherals, and real-time diagnostics.',
-    'projects.harbour': 'A Rust compiler project for CA-Clipper and Harbour compatibility, with a C backend, tests, and continuous integration.',
-    'projects.6502': 'An interactive MOS 6502 computer with an assembler, live bus views, and a test runner.',
-    'projects.6502stack': 'MOS 6502 · Assembly · Simulation',
-    'contact.kicker': 'Contact', 'contact.title': 'Let’s talk embedded systems.', 'contact.book': 'Book'
+    'hero.role': 'Embedded software developer',
+    'hero.summary': 'I develop firmware and communication systems for agricultural and industrial equipment.',
+    'hero.projects': 'View projects',
+    'hero.book': 'Explore the book',
+    'about.title': 'About',
+    'about.summary': 'I’ve worked in software development since 1997. At AR2 Labs, I work on firmware, electronics, and hardware–software integration.',
+    'about.firmware': 'Firmware & embedded systems',
+    'about.firmwareBody': 'C/C++, microcontrollers, FreeRTOS, and embedded Linux.',
+    'about.networks': 'Vehicle networks',
+    'about.networksBody': 'CAN, SAE J1939, and ISOBUS (ISO 11783), including Virtual Terminal and Task Controller.',
+    'about.diagnostics': 'Integration & diagnostics',
+    'about.diagnosticsBody': 'Bus analysis and diagnostics on the bench and on the machine.',
+    'projects.title': 'Selected projects',
+    'projects.all': 'All repositories',
+    'projects.torquebus': 'A vehicle network workbench for CAN capture, DBC decoding, diagnostics, and simulation.',
+    'projects.avr': 'An offline Arduino simulator with a visual circuit editor, virtual peripherals, and diagnostics.',
+    'projects.6502': 'A MOS 6502 simulator with an assembler, live bus visualization, and a test runner.',
+    'projects.harbour': 'A compiler written in Rust for CA-Clipper and Harbour compatibility, with a C backend.',
+    'projects.harbourStack': 'Rust · Compilers · C',
+    'book.label': 'Technical book',
+    'book.summary': 'A practical guide to the networks that connect tractors and implements, from the CAN physical layer to SAE J1939 and ISOBUS diagnostics.',
+    'book.details': '22 chapters · 112 exercises · 4 diagnostic case studies',
+    'book.sample': 'Read a free sample',
+    'book.site': 'Visit Do Bit ao Campo',
+    'book.coverAlt': 'Cover of Fundamentos de CAN, J1939 e ISOBUS',
+    'contact.title': 'Contact',
+    'contact.location': 'Maringá, Paraná, Brazil'
   },
   pt: {
-    'meta.title': 'Anderson Costa — Software embarcado e sistemas de campo',
-    'meta.description': 'Anderson Costa desenvolve software desde 1997, com foco em firmware, sistemas embarcados e redes CAN, J1939 e ISOBUS. Autor de Fundamentos de CAN, J1939 e ISOBUS.',
-    'nav.label': 'Navegação principal', 'nav.home': 'Arcostasi — início', 'nav.menu': 'Menu', 'nav.close': 'Fechar menu',
-    'nav.about': 'Sobre', 'nav.book': 'Livro', 'nav.projects': 'Projetos', 'nav.contact': 'Contato',
+    'meta.title': 'Anderson Costa — Software embarcado',
+    'meta.description': 'Anderson Costa, desenvolvedor de software embarcado na AR2 Labs. Firmware, redes veiculares e autor de Fundamentos de CAN, J1939 e ISOBUS.',
+    'nav.label': 'Navegação principal',
+    'nav.home': 'Arcostasi — início',
+    'nav.skip': 'Pular para o conteúdo',
+    'nav.menu': 'Menu',
+    'nav.close': 'Fechar',
+    'nav.about': 'Sobre',
+    'nav.projects': 'Projetos',
+    'nav.book': 'Livro',
+    'nav.contact': 'Contato',
     'language.label': 'Idioma',
-    'hero.kicker': 'Desenvolvedor de software embarcado · Autor técnico',
-    'hero.subtitle': 'Software embarcado para máquinas que trabalham no campo.',
-    'hero.summary': 'Firmware, eletrônica e redes de comunicação para automação agrícola e industrial. Desenvolvedor desde 1997, em Maringá, Paraná.',
-    'hero.bookCta': 'Conheça o livro', 'hero.projectsCta': 'Projetos selecionados',
-    'about.kicker': 'Engenharia aplicada', 'about.title': 'Do sinal à máquina.',
-    'about.summary': 'Meu trabalho aproxima firmware, eletrônica e software de aplicação. O foco está em sistemas confiáveis e na comunicação entre tratores, implementos e equipamentos industriais.',
-    'about.areas': 'Áreas técnicas', 'about.layerTitle': 'Camada física',
-    'about.layerBody': 'Sinais diferenciais, temporização do barramento e diagnóstico com instrumentos.',
-    'about.protocolTitle': 'Protocolos', 'about.protocolBody': 'CAN, SAE J1939 e ISOBUS (ISO 11783), da arbitragem à interpretação das mensagens.',
-    'about.embeddedTitle': 'Sistemas embarcados', 'about.embeddedBody': 'Firmware em C/C++, microcontroladores, software de tempo real e integração com equipamentos.',
-    'book.kicker': 'Obra de referência técnica · 1ª edição · 2026',
-    'book.subtitle': 'Do bit ao diagnóstico em tratores e implementos agrícolas',
-    'book.summary': 'Um guia prático pelas redes que conectam tratores e implementos: da camada física CAN aos protocolos SAE J1939 e ISOBUS, com exercícios e estudos de caso de diagnóstico.',
-    'book.details': 'Dados do livro', 'book.pages': 'páginas', 'book.chapters': 'capítulos', 'book.exercises': 'exercícios',
-    'book.cases': 'casos de diagnóstico', 'book.siteCta': 'Visite o site do livro', 'book.sampleCta': 'Leia a amostra gratuita',
-    'book.coverLink': 'Visite o site oficial do livro', 'book.coverAlt': 'Capa de Fundamentos de CAN, J1939 e ISOBUS',
-    'projects.kicker': 'Trabalho selecionado', 'projects.title': 'Projetos', 'projects.all': 'Todos os repositórios',
-    'projects.torquebus': 'Bancada aberta para redes veiculares: captura CAN, decodificação DBC, diagnósticos, simulação e dashboards.',
-    'projects.avr': 'Simulador offline de Arduino com editor visual de circuitos, periféricos e diagnóstico em tempo real.',
-    'projects.harbour': 'Compilador em Rust para compatibilidade com CA-Clipper e Harbour, com backend em C, testes e integração contínua.',
-    'projects.6502': 'Computador MOS 6502 interativo com assembler, visualização do barramento e execução de testes.',
-    'projects.6502stack': 'MOS 6502 · Assembly · Simulação',
-    'contact.kicker': 'Contato', 'contact.title': 'Vamos conversar sobre sistemas embarcados.', 'contact.book': 'Livro'
+    'hero.role': 'Desenvolvedor de software embarcado',
+    'hero.summary': 'Desenvolvo firmware e sistemas de comunicação para equipamentos agrícolas e industriais.',
+    'hero.projects': 'Ver projetos',
+    'hero.book': 'Conhecer o livro',
+    'about.title': 'Sobre',
+    'about.summary': 'Trabalho com desenvolvimento de software desde 1997. Na AR2 Labs, atuo com firmware, eletrônica e integração entre hardware e software.',
+    'about.firmware': 'Firmware e sistemas embarcados',
+    'about.firmwareBody': 'C/C++, microcontroladores, FreeRTOS e Linux embarcado.',
+    'about.networks': 'Redes veiculares',
+    'about.networksBody': 'CAN, SAE J1939 e ISOBUS (ISO 11783), incluindo Terminal Virtual e Controlador de Tarefas.',
+    'about.diagnostics': 'Integração e diagnóstico',
+    'about.diagnosticsBody': 'Análise de barramentos e diagnóstico na bancada e na máquina.',
+    'projects.title': 'Projetos selecionados',
+    'projects.all': 'Todos os repositórios',
+    'projects.torquebus': 'Bancada para redes veiculares com captura CAN, decodificação DBC, diagnóstico e simulação.',
+    'projects.avr': 'Simulador offline de Arduino com editor visual de circuitos, periféricos virtuais e diagnóstico.',
+    'projects.6502': 'Simulador de MOS 6502 com montador, visualização do barramento em tempo real e execução de testes.',
+    'projects.harbour': 'Compilador escrito em Rust para compatibilidade com CA-Clipper e Harbour, com backend em C.',
+    'projects.harbourStack': 'Rust · Compiladores · C',
+    'book.label': 'Livro técnico',
+    'book.summary': 'Um guia prático sobre as redes que conectam tratores e implementos, da camada física do CAN ao diagnóstico com SAE J1939 e ISOBUS.',
+    'book.details': '22 capítulos · 112 exercícios · 4 estudos de caso de diagnóstico',
+    'book.sample': 'Ler amostra gratuita',
+    'book.site': 'Visitar Do Bit ao Campo',
+    'book.coverAlt': 'Capa de Fundamentos de CAN, J1939 e ISOBUS',
+    'contact.title': 'Contato',
+    'contact.location': 'Maringá, Paraná, Brasil'
   },
   es: {
-    'meta.title': 'Anderson Costa — Software embebido y sistemas de campo',
-    'meta.description': 'Anderson Costa desarrolla software desde 1997, con foco en firmware, sistemas embebidos y redes CAN, J1939 e ISOBUS. Autor de Fundamentos de CAN, J1939 e ISOBUS.',
-    'nav.label': 'Navegación principal', 'nav.home': 'Arcostasi — inicio', 'nav.menu': 'Menú', 'nav.close': 'Cerrar menú',
-    'nav.about': 'Perfil', 'nav.book': 'Libro', 'nav.projects': 'Proyectos', 'nav.contact': 'Contacto',
+    'meta.title': 'Anderson Costa — Software embebido',
+    'meta.description': 'Anderson Costa, desarrollador de software embebido en AR2 Labs. Firmware, redes de vehículos y autor de Fundamentos de CAN, J1939 e ISOBUS.',
+    'nav.label': 'Navegación principal',
+    'nav.home': 'Arcostasi — inicio',
+    'nav.skip': 'Saltar al contenido',
+    'nav.menu': 'Menú',
+    'nav.close': 'Cerrar',
+    'nav.about': 'Perfil',
+    'nav.projects': 'Proyectos',
+    'nav.book': 'Libro',
+    'nav.contact': 'Contacto',
     'language.label': 'Idioma',
-    'hero.kicker': 'Desarrollador de software embebido · Autor técnico',
-    'hero.subtitle': 'Software embebido para máquinas que trabajan en el campo.',
-    'hero.summary': 'Firmware, electrónica y redes de comunicación para la automatización agrícola e industrial. Desarrollador desde 1997, en Maringá, Paraná, Brasil.',
-    'hero.bookCta': 'Conoce el libro', 'hero.projectsCta': 'Proyectos seleccionados',
-    'about.kicker': 'Ingeniería aplicada', 'about.title': 'De la señal a la máquina.',
-    'about.summary': 'Mi trabajo conecta firmware, electrónica y software de aplicación. El foco está en sistemas confiables y en la comunicación entre tractores, implementos y equipos industriales.',
-    'about.areas': 'Áreas técnicas', 'about.layerTitle': 'Capa física',
-    'about.layerBody': 'Señales diferenciales, temporización del bus y diagnóstico con instrumentos.',
-    'about.protocolTitle': 'Protocolos', 'about.protocolBody': 'CAN, SAE J1939 e ISOBUS (ISO 11783), desde el arbitraje hasta la interpretación de mensajes.',
-    'about.embeddedTitle': 'Sistemas embebidos', 'about.embeddedBody': 'Firmware en C/C++, microcontroladores, software en tiempo real e integración con equipos.',
-    'book.kicker': 'Obra técnica de referencia · 1.ª edición · 2026',
-    'book.subtitle': 'Del bit al diagnóstico en tractores e implementos agrícolas',
-    'book.summary': 'Una guía práctica de las redes que conectan tractores e implementos: desde la capa física CAN hasta SAE J1939 e ISOBUS, con ejercicios y casos de diagnóstico.',
-    'book.details': 'Datos del libro', 'book.pages': 'páginas', 'book.chapters': 'capítulos', 'book.exercises': 'ejercicios',
-    'book.cases': 'casos de diagnóstico', 'book.siteCta': 'Visita el sitio del libro', 'book.sampleCta': 'Lee una muestra gratuita',
-    'book.coverLink': 'Abre el sitio oficial del libro', 'book.coverAlt': 'Portada de Fundamentos de CAN, J1939 e ISOBUS',
-    'projects.kicker': 'Trabajo seleccionado', 'projects.title': 'Proyectos', 'projects.all': 'Todos los repositorios',
-    'projects.torquebus': 'Banco de trabajo abierto para redes automotrices: captura CAN, decodificación DBC, diagnóstico, simulación y paneles.',
-    'projects.avr': 'Simulador Arduino sin conexión, con editor visual de circuitos, periféricos y diagnóstico en tiempo real.',
-    'projects.harbour': 'Proyecto de compilador en Rust compatible con CA-Clipper y Harbour, con backend en C, pruebas e integración continua.',
-    'projects.6502': 'Computadora MOS 6502 interactiva con ensamblador, visualización del bus y ejecución de pruebas.',
-    'projects.6502stack': 'MOS 6502 · Ensamblador · Simulación',
-    'contact.kicker': 'Contacto', 'contact.title': 'Hablemos de sistemas embebidos.', 'contact.book': 'Libro'
+    'hero.role': 'Desarrollador de software embebido',
+    'hero.summary': 'Desarrollo firmware y sistemas de comunicación para equipos agrícolas e industriales.',
+    'hero.projects': 'Ver proyectos',
+    'hero.book': 'Conocer el libro',
+    'about.title': 'Perfil',
+    'about.summary': 'Trabajo en desarrollo de software desde 1997. En AR2 Labs me dedico al firmware, la electrónica y la integración entre hardware y software.',
+    'about.firmware': 'Firmware y sistemas embebidos',
+    'about.firmwareBody': 'C/C++, microcontroladores, FreeRTOS y Linux embebido.',
+    'about.networks': 'Redes de vehículos',
+    'about.networksBody': 'CAN, SAE J1939 e ISOBUS (ISO 11783), incluidos el Terminal Virtual y el Controlador de Tareas.',
+    'about.diagnostics': 'Integración y diagnóstico',
+    'about.diagnosticsBody': 'Análisis del bus y diagnóstico en el banco de pruebas y en la máquina.',
+    'projects.title': 'Proyectos seleccionados',
+    'projects.all': 'Todos los repositorios',
+    'projects.torquebus': 'Herramienta para redes de vehículos con captura CAN, decodificación DBC, diagnóstico y simulación.',
+    'projects.avr': 'Simulador de Arduino sin conexión con editor visual de circuitos, periféricos virtuales y diagnóstico.',
+    'projects.6502': 'Simulador MOS 6502 con ensamblador, visualización del bus en tiempo real y ejecución de pruebas.',
+    'projects.harbour': 'Compilador escrito en Rust para ofrecer compatibilidad con CA-Clipper y Harbour, con backend en C.',
+    'projects.harbourStack': 'Rust · Compiladores · C',
+    'book.label': 'Libro técnico',
+    'book.summary': 'Una guía práctica sobre las redes que conectan tractores e implementos, desde la capa física de CAN hasta el diagnóstico con SAE J1939 e ISOBUS.',
+    'book.details': '22 capítulos · 112 ejercicios · 4 casos de diagnóstico',
+    'book.sample': 'Leer una muestra gratuita',
+    'book.site': 'Visitar Do Bit ao Campo',
+    'book.coverAlt': 'Portada de Fundamentos de CAN, J1939 e ISOBUS',
+    'contact.title': 'Contacto',
+    'contact.location': 'Maringá, Paraná, Brasil'
   }
 };
 
 const html = document.documentElement;
-const nav = document.querySelector('.topo');
-const toggle = document.getElementById('nav-toggle');
-const links = document.getElementById('nav-links');
+const header = document.querySelector('.topo');
+const menuButton = document.querySelector('.nav-toggle');
+const menuLinks = document.getElementById('nav-links');
+const languageGroup = document.querySelector('.idiomas');
+const languageButtons = languageGroup.querySelectorAll('button');
+const mobile = window.matchMedia('(max-width: 720px)');
+const preferenceKey = 'arcostasi-language';
 let language = 'en';
 let menuOpen = false;
 
-function setLanguage(next) {
-  if (!TEXT[next]) return;
-  language = next;
-  const copy = TEXT[language];
-  html.lang = language === 'pt' ? 'pt-BR' : language === 'es' ? 'es' : 'en';
-  document.querySelectorAll('[data-i18n]').forEach(element => {
-    const value = copy[element.dataset.i18n];
-    if (value !== undefined) element.textContent = value;
-  });
-  document.querySelectorAll('[data-i18n-alt]').forEach(element => {
-    const value = copy[element.dataset.i18nAlt];
-    if (value !== undefined) element.alt = value;
-  });
-  document.querySelectorAll('[data-i18n-aria]').forEach(element => {
-    const value = copy[element.dataset.i18nAria];
-    if (value !== undefined) element.setAttribute('aria-label', value);
-  });
-  document.querySelectorAll('[data-i18n-content]').forEach(element => {
-    const value = copy[element.dataset.i18nContent];
-    if (value !== undefined) element.setAttribute('content', value);
-  });
-  document.title = copy['meta.title'];
-  toggle.textContent = copy[menuOpen ? 'nav.close' : 'nav.menu'];
-  document.querySelectorAll('[data-language]').forEach(button => {
-    const active = button.dataset.language === language;
-    button.classList.toggle('ativo', active);
-    button.setAttribute('aria-pressed', String(active));
-  });
-  try { localStorage.setItem('arcostasi-language', language); } catch { /* Preference storage is optional. */ }
+function updateMenuButton() {
+  menuButton.textContent = TEXT[language][menuOpen ? 'nav.close' : 'nav.menu'];
+  menuButton.setAttribute('aria-expanded', String(menuOpen));
 }
 
-document.querySelectorAll('[data-language]').forEach(button => {
-  button.addEventListener('click', () => setLanguage(button.dataset.language));
-});
+function setMenu(open) {
+  menuOpen = open;
+  menuLinks.hidden = mobile.matches && !open;
+  updateMenuButton();
+}
 
-toggle.addEventListener('click', () => {
-  menuOpen = !menuOpen;
-  toggle.setAttribute('aria-expanded', String(menuOpen));
-  links.classList.toggle('aberto', menuOpen);
-  toggle.textContent = TEXT[language][menuOpen ? 'nav.close' : 'nav.menu'];
-});
+function setLanguage(next) {
+  language = next;
+  const copy = TEXT[language];
+  html.lang = language === 'pt' ? 'pt-BR' : language;
+  document.title = copy['meta.title'];
 
-links.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    menuOpen = false;
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.textContent = TEXT[language]['nav.menu'];
-    links.classList.remove('aberto');
-  });
-});
+  for (const element of document.querySelectorAll('[data-i18n]')) {
+    element.textContent = copy[element.dataset.i18n];
+  }
 
-const setNavSurface = () => nav.classList.toggle('scrolled', window.scrollY > 12);
-setNavSurface();
-window.addEventListener('scroll', setNavSurface, { passive: true });
+  for (const attribute of ['aria-label', 'alt', 'content']) {
+    const translation = attribute === 'aria-label' ? 'aria' : attribute;
+    const marker = 'data-i18n-' + translation;
+    for (const element of document.querySelectorAll('[' + marker + ']')) {
+      element.setAttribute(attribute, copy[element.getAttribute(marker)]);
+    }
+  }
 
+  for (const button of languageButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.language === language));
+  }
+
+  updateMenuButton();
+}
+
+function syncNavigation() {
+  menuButton.hidden = !mobile.matches;
+  setMenu(false);
+}
+
+function syncHeaderShadow() {
+  header.classList.toggle('scrolled', window.scrollY > 12);
+}
+
+let savedLanguage;
 try {
-  const savedLanguage = localStorage.getItem('arcostasi-language');
-  if (savedLanguage && TEXT[savedLanguage]) setLanguage(savedLanguage);
-} catch { /* Keep English when preference storage is unavailable. */ }
+  savedLanguage = localStorage.getItem(preferenceKey);
+} catch { /* Preference storage is optional. */ }
+
+if (Object.hasOwn(TEXT, savedLanguage)) setLanguage(savedLanguage);
+
+for (const button of languageButtons) {
+  button.addEventListener('click', () => {
+    setLanguage(button.dataset.language);
+    try {
+      localStorage.setItem(preferenceKey, language);
+    } catch { /* Preference storage is optional. */ }
+  });
+}
+
+menuButton.addEventListener('click', () => setMenu(!menuOpen));
+menuLinks.addEventListener('click', event => {
+  if (menuOpen && event.target.closest('a')) setMenu(false);
+});
+header.addEventListener('keydown', event => {
+  if (menuOpen && event.key === 'Escape') {
+    setMenu(false);
+    menuButton.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (menuOpen && !header.contains(event.target)) setMenu(false);
+});
+
+mobile.addEventListener('change', syncNavigation);
+window.addEventListener('scroll', syncHeaderShadow, { passive: true });
+header.classList.add('interativa');
+languageGroup.hidden = false;
+syncNavigation();
+syncHeaderShadow();

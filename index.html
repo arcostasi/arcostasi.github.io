@@ -3,138 +3,171 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1F2937">
-  <meta name="description" data-i18n-content="meta.description" content="Anderson Costa has worked in software development since 1997, focusing on firmware, embedded systems, and CAN, J1939, and ISOBUS networks. Author of Fundamentos de CAN, J1939 e ISOBUS.">
+  <meta name="theme-color" content="#101B2C">
+  <meta name="description" data-i18n-content="meta.description" content="Anderson Costa, embedded software developer at AR2 Labs. Firmware, vehicle networks, and author of Fundamentos de CAN, J1939 e ISOBUS.">
   <meta property="og:type" content="profile">
-  <meta property="og:title" data-i18n-content="meta.title" content="Anderson Costa — Embedded Software and Field Systems">
-  <meta property="og:description" data-i18n-content="meta.description" content="Firmware, vehicle networks, and agricultural automation. Author of Fundamentos de CAN, J1939 e ISOBUS.">
+  <meta property="og:title" data-i18n-content="meta.title" content="Anderson Costa — Embedded software">
+  <meta property="og:description" data-i18n-content="meta.description" content="Anderson Costa, embedded software developer at AR2 Labs. Firmware, vehicle networks, and author of Fundamentos de CAN, J1939 e ISOBUS.">
   <meta property="og:url" content="https://arcostasi.github.io/">
-  <meta property="og:image" content="https://dobitaocampo.com.br/assets/capa.webp">
+  <meta property="og:image" content="https://arcostasi.github.io/assets/capa.webp">
   <meta property="og:image:alt" data-i18n-content="book.coverAlt" content="Cover of Fundamentos de CAN, J1939 e ISOBUS">
-  <title data-i18n-content="meta.title">Anderson Costa — Embedded Software and Field Systems</title>
+  <title>Anderson Costa — Embedded software</title>
+  <link rel="canonical" href="https://arcostasi.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="stylesheet" href="style.css?v=2.1">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="profile.js?v=3" defer></script>
 </head>
 <body>
+  <a class="pular" href="#inicio" data-i18n="nav.skip">Skip to content</a>
   <header class="topo">
-    <nav class="nav caixa" aria-label="Primary navigation" data-i18n-aria="nav.label">
+    <nav class="caixa nav" aria-label="Primary navigation" data-i18n-aria="nav.label">
       <a class="marca" href="#inicio" aria-label="Arcostasi — home" data-i18n-aria="nav.home">arcostasi</a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-i18n="nav.menu">Menu</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
       <ul class="nav-links" id="nav-links">
         <li><a href="#sobre" data-i18n="nav.about">About</a></li>
-        <li><a href="#livro" data-i18n="nav.book">Book</a></li>
         <li><a href="#projetos" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#livro" data-i18n="nav.book">Book</a></li>
         <li><a href="#contato" data-i18n="nav.contact">Contact</a></li>
       </ul>
-      <div class="idiomas" role="group" aria-label="Language" data-i18n-aria="language.label">
-        <button type="button" data-language="en" aria-pressed="true" class="ativo">EN</button>
-        <button type="button" data-language="pt" aria-pressed="false">PT</button>
-        <button type="button" data-language="es" aria-pressed="false">ES</button>
+      <div class="idiomas" role="group" aria-label="Language" data-i18n-aria="language.label" hidden>
+        <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" data-language="pt" lang="pt-BR" aria-label="Português" aria-pressed="false">PT</button>
+        <button type="button" data-language="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
       </div>
     </nav>
   </header>
 
-  <main id="inicio">
+  <main id="inicio" tabindex="-1">
     <section class="destaque" aria-labelledby="titulo">
-      <div class="caixa destaque-conteudo">
+      <div class="caixa destaque-layout">
         <div class="destaque-texto">
-          <p class="rotulo" data-i18n="hero.kicker">Embedded software developer · Technical author</p>
           <h1 id="titulo">Anderson Costa</h1>
-          <p class="subtitulo" data-i18n="hero.subtitle">Embedded software for machines at work in the field.</p>
-          <p class="lead" data-i18n="hero.summary">Firmware, electronics, and communication networks for agricultural and industrial automation. Software developer since 1997, based in Maringá, Paraná, Brazil.</p>
+          <p class="cargo" data-i18n="hero.role">Embedded software developer</p>
+          <p class="resumo" data-i18n="hero.summary">I develop firmware and communication systems for agricultural and industrial equipment.</p>
           <div class="acoes">
-            <a class="botao primario" href="https://dobitaocampo.com.br/"><span data-i18n="hero.bookCta">Explore the book</span><span aria-hidden="true">↗</span></a>
-            <a class="botao contorno" href="#projetos" data-i18n="hero.projectsCta">Selected projects</a>
+            <a class="botao botao--claro" href="#projetos" data-i18n="hero.projects">View projects</a>
+            <a class="botao botao--contorno" href="#livro" data-i18n="hero.book">Explore the book</a>
           </div>
-          <p class="areas">C / C++ <span>·</span> CAN <span>·</span> SAE J1939 <span>·</span> ISOBUS</p>
         </div>
+        <svg class="barramento" viewBox="0 0 460 232" aria-hidden="true">
+          <g fill="none" stroke="#3B4A5E">
+            <path d="M12 20H448M12 212H448"/>
+            <path d="M24 20V212M88 20V212M152 20V212M216 20V212M280 20V212M344 20V212M408 20V212" opacity=".45"/>
+          </g>
+          <g fill="none" stroke-width="2">
+            <path d="M12 109H374" stroke="#A9D0F5"/>
+            <path d="M12 125H374" stroke="#4F7FAE"/>
+            <path d="M68 72V109M260 72V109M148 109V160" stroke="#A9D0F5"/>
+            <path d="M104 72V125M296 72V125M184 125V160" stroke="#4F7FAE"/>
+          </g>
+          <g fill="#172941" stroke="#4F7FAE" stroke-width="1.5">
+            <rect x="48" y="39" width="76" height="33" rx="4"/>
+            <rect x="240" y="39" width="76" height="33" rx="4"/>
+            <rect x="128" y="160" width="76" height="33" rx="4"/>
+          </g>
+          <g fill="#A9D0F5">
+            <circle cx="68" cy="109" r="3"/><circle cx="148" cy="109" r="3"/><circle cx="260" cy="109" r="3"/>
+          </g>
+          <g fill="#4F7FAE">
+            <circle cx="104" cy="125" r="3"/><circle cx="184" cy="125" r="3"/><circle cx="296" cy="125" r="3"/>
+          </g>
+          <g class="barramento-rotulos">
+            <text x="386" y="112">CAN_H</text>
+            <text x="386" y="130">CAN_L</text>
+          </g>
+        </svg>
       </div>
-      <svg class="barramento" viewBox="0 0 1440 90" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <g fill="none" stroke="#52677D" stroke-width="1.5">
-          <path d="M0 44H1440M0 52H1440"/>
-          <path d="M180 44V22m220 30v22m240-30V22m220 30v22m240-30V22m220 30v22"/>
-          <rect x="160" y="6" width="40" height="16" rx="2"/><rect x="380" y="68" width="40" height="16" rx="2"/>
-          <rect x="620" y="6" width="40" height="16" rx="2"/><rect x="840" y="68" width="40" height="16" rx="2"/>
-          <rect x="1080" y="6" width="40" height="16" rx="2"/><rect x="1300" y="68" width="40" height="16" rx="2"/>
-        </g>
-        <g fill="#94A3B8"><circle cx="180" cy="44" r="3"/><circle cx="400" cy="52" r="3"/><circle cx="640" cy="44" r="3"/><circle cx="860" cy="52" r="3"/><circle cx="1100" cy="44" r="3"/><circle cx="1320" cy="52" r="3"/></g>
-      </svg>
     </section>
 
-    <section class="secao" id="sobre" aria-labelledby="titulo-sobre">
+    <section class="secao secao--gelo" id="sobre" aria-labelledby="titulo-sobre">
       <div class="caixa">
-        <p class="rotulo" data-i18n="about.kicker">Engineering in practice</p>
-        <h2 id="titulo-sobre" data-i18n="about.title">From signal to machine.</h2>
-        <p class="chamada" data-i18n="about.summary">My work connects firmware, electronics, and application software. The focus is on reliable systems and communication between tractors, implements, and industrial equipment.</p>
-        <div class="trajeto" aria-label="Technical focus areas" data-i18n-aria="about.areas">
-          <div><span>01</span><h3 data-i18n="about.layerTitle">Physical layer</h3><p data-i18n="about.layerBody">Differential signals, bus timing, and instrument-based diagnostics.</p></div>
-          <div><span>02</span><h3 data-i18n="about.protocolTitle">Protocols</h3><p data-i18n="about.protocolBody">CAN, SAE J1939, and ISOBUS (ISO 11783), from arbitration to message interpretation.</p></div>
-          <div><span>03</span><h3 data-i18n="about.embeddedTitle">Embedded systems</h3><p data-i18n="about.embeddedBody">C/C++ firmware, microcontrollers, real-time software, and equipment integration.</p></div>
-        </div>
+        <h2 id="titulo-sobre" data-i18n="about.title">About</h2>
+        <p class="introducao" data-i18n="about.summary">I’ve worked in software development since 1997. At AR2 Labs, I work on firmware, electronics, and hardware–software integration.</p>
+        <ul class="areas">
+          <li>
+            <h3 data-i18n="about.firmware">Firmware &amp; embedded systems</h3>
+            <p data-i18n="about.firmwareBody">C/C++, microcontrollers, FreeRTOS, and embedded Linux.</p>
+          </li>
+          <li>
+            <h3 data-i18n="about.networks">Vehicle networks</h3>
+            <p data-i18n="about.networksBody">CAN, SAE J1939, and ISOBUS (ISO 11783), including Virtual Terminal and Task Controller.</p>
+          </li>
+          <li>
+            <h3 data-i18n="about.diagnostics">Integration &amp; diagnostics</h3>
+            <p data-i18n="about.diagnosticsBody">Bus analysis and diagnostics on the bench and on the machine.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="secao livro" id="livro" aria-labelledby="titulo-livro">
-      <div class="caixa livro-layout">
-        <div>
-          <p class="rotulo" data-i18n="book.kicker">Technical reference · First edition · 2026</p>
-          <h2 id="titulo-livro">Fundamentos de CAN,<br>J1939 e ISOBUS</h2>
-          <p class="livro-subtitulo" data-i18n="book.subtitle">From bits to diagnostics in agricultural tractors and implements</p>
-          <p data-i18n="book.summary">A practical guide to the networks that connect tractors and implements: from the CAN physical layer to SAE J1939 and ISOBUS, with exercises and diagnostic case studies.</p>
-          <ul class="livro-dados" aria-label="Book details" data-i18n-aria="book.details">
-            <li><strong>217</strong><span data-i18n="book.pages">pages</span></li>
-            <li><strong>22</strong><span data-i18n="book.chapters">chapters</span></li>
-            <li><strong>112</strong><span data-i18n="book.exercises">exercises</span></li>
-            <li><strong>4</strong><span data-i18n="book.cases">diagnostic cases</span></li>
-          </ul>
-          <div class="acoes">
-            <a class="botao escuro" href="https://dobitaocampo.com.br/"><span data-i18n="book.siteCta">Visit the book website</span><span aria-hidden="true">↗</span></a>
-            <a class="link-texto" href="https://dobitaocampo.com.br/#amostra" data-i18n="book.sampleCta">Read a free sample</a>
-          </div>
-        </div>
-        <a class="livro-capa-link" href="https://dobitaocampo.com.br/" aria-label="Open the official book website" data-i18n-aria="book.coverLink">
-          <img src="assets/capa.webp" width="720" height="1017" loading="lazy" alt="Cover of Fundamentos de CAN, J1939 e ISOBUS" data-i18n-alt="book.coverAlt">
-        </a>
-      </div>
-    </section>
-
-    <section class="secao projetos" id="projetos" aria-labelledby="titulo-projetos">
+    <section class="secao secao--papel" id="projetos" aria-labelledby="titulo-projetos">
       <div class="caixa">
         <div class="cabecalho-secao">
-          <div><p class="rotulo" data-i18n="projects.kicker">Selected work</p><h2 id="titulo-projetos" data-i18n="projects.title">Projects</h2></div>
-          <a class="link-texto" href="https://github.com/arcostasi"><span data-i18n="projects.all">All repositories</span> <span aria-hidden="true">↗</span></a>
+          <h2 id="titulo-projetos" data-i18n="projects.title">Selected projects</h2>
+          <a class="link-texto" href="https://github.com/arcostasi?tab=repositories"><span data-i18n="projects.all">All repositories</span> <span aria-hidden="true">↗</span></a>
         </div>
         <div class="lista-projetos">
           <article class="projeto">
-            <span class="projeto-numero">01</span><div><h3><a href="https://github.com/ar2labs/torquebus">TorqueBus Studio <span aria-hidden="true">↗</span></a></h3><p data-i18n="projects.torquebus">An open workbench for automotive networks: CAN capture, DBC decoding, diagnostics, simulation, and dashboards.</p></div><p class="projeto-stack">C++23 · Qt · CAN · J1939</p>
+            <div>
+              <h3><a href="https://github.com/ar2labs/torquebus">TorqueBus Studio <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="projects.torquebus">A vehicle network workbench for CAN capture, DBC decoding, diagnostics, and simulation.</p>
+            </div>
+            <p class="projeto-stack">C++ · Qt · CAN</p>
           </article>
           <article class="projeto">
-            <span class="projeto-numero">02</span><div><h3><a href="https://github.com/arcostasi/avr8js-electron-playground">AVR8js Electron Playground <span aria-hidden="true">↗</span></a></h3><p data-i18n="projects.avr">An offline Arduino simulator with a visual circuit editor, peripherals, and real-time diagnostics.</p></div><p class="projeto-stack">TypeScript · Electron · AVR</p>
+            <div>
+              <h3><a href="https://github.com/arcostasi/avr8js-electron-playground">AVR8js Electron Playground <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="projects.avr">An offline Arduino simulator with a visual circuit editor, virtual peripherals, and diagnostics.</p>
+            </div>
+            <p class="projeto-stack">TypeScript · Electron · AVR</p>
           </article>
           <article class="projeto">
-            <span class="projeto-numero">03</span><div><h3><a href="https://github.com/arcostasi/6502-labsim">6502 Laboratory Simulator <span aria-hidden="true">↗</span></a></h3><p data-i18n="projects.6502">An interactive MOS 6502 computer with an assembler, live bus views, and a test runner.</p></div><p class="projeto-stack" data-i18n="projects.6502stack">MOS 6502 · Assembly · Simulation</p>
+            <div>
+              <h3><a href="https://github.com/arcostasi/6502-labsim">6502 Laboratory Simulator <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="projects.6502">A MOS 6502 simulator with an assembler, live bus visualization, and a test runner.</p>
+            </div>
+            <p class="projeto-stack">MOS 6502 · Assembly</p>
           </article>
           <article class="projeto">
-            <span class="projeto-numero">04</span><div><h3><a href="https://github.com/arcostasi/harbour-rust">Harbour Rust <span aria-hidden="true">↗</span></a></h3><p data-i18n="projects.harbour">A Rust compiler project for CA-Clipper and Harbour compatibility, with a C backend, tests, and continuous integration.</p></div><p class="projeto-stack">Rust · Compilers · C</p>
+            <div>
+              <h3><a href="https://github.com/arcostasi/harbour-rust">Harbour Rust <span aria-hidden="true">↗</span></a></h3>
+              <p data-i18n="projects.harbour">A compiler written in Rust for CA-Clipper and Harbour compatibility, with a C backend.</p>
+            </div>
+            <p class="projeto-stack" data-i18n="projects.harbourStack">Rust · Compilers · C</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="secao secao--gelo" id="livro" aria-labelledby="titulo-livro">
+      <div class="caixa livro-layout">
+        <div class="livro-texto">
+          <p class="kicker" data-i18n="book.label">Technical book</p>
+          <h2 id="titulo-livro" lang="pt-BR">Fundamentos de CAN, J1939 e ISOBUS</h2>
+          <p class="introducao" data-i18n="book.summary">A practical guide to the networks that connect tractors and implements, from the CAN physical layer to SAE J1939 and ISOBUS diagnostics.</p>
+          <p class="livro-dados" data-i18n="book.details">22 chapters · 112 exercises · 4 diagnostic case studies</p>
+          <div class="acoes">
+            <a class="botao botao--marinho" href="https://dobitaocampo.com.br/#amostra" data-i18n="book.sample">Read a free sample</a>
+            <a class="link-texto" href="https://dobitaocampo.com.br/"><span data-i18n="book.site">Visit Do Bit ao Campo</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <img class="livro-capa" src="assets/capa.webp" width="720" height="1017" loading="lazy" decoding="async" alt="Cover of Fundamentos de CAN, J1939 e ISOBUS" data-i18n-alt="book.coverAlt">
       </div>
     </section>
 
     <section class="contato" id="contato" aria-labelledby="titulo-contato">
       <div class="caixa contato-layout">
-        <div><p class="rotulo" data-i18n="contact.kicker">Contact</p><h2 id="titulo-contato" data-i18n="contact.title">Let’s talk embedded systems.</h2></div>
-        <div class="contato-links">
-          <a href="https://github.com/arcostasi">GitHub <span>github.com/arcostasi ↗</span></a>
-          <a href="https://linkedin.com/in/arcostasi">LinkedIn <span>linkedin.com/in/arcostasi ↗</span></a>
-          <a href="https://dobitaocampo.com.br/"><span data-i18n="contact.book">Book</span> <span>dobitaocampo.com.br ↗</span></a>
+        <div>
+          <h2 id="titulo-contato" data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.location">Maringá, Paraná, Brazil</p>
         </div>
+        <ul class="contato-links">
+          <li><a class="botao botao--claro" href="https://www.linkedin.com/in/arcostasi/" rel="me">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a class="botao botao--contorno" href="https://github.com/arcostasi" rel="me">GitHub <span aria-hidden="true">↗</span></a></li>
+        </ul>
       </div>
     </section>
   </main>
-
-  <footer class="rodape"><div class="caixa"><span>Anderson Costa</span><span>Maringá · Paraná · Brazil</span></div></footer>
-  <script src="profile.js?v=2.1" defer></script>
 </body>
 </html>
