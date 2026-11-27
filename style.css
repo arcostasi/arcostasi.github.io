@@ -26,7 +26,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--top) + 14px); }
 body { margin: 0; background: var(--canvas); color: var(--text); font: 1rem/1.65 var(--font); }
 img { display: block; max-width: 100%; height: auto; }
-h1, h2, h3, p, figure, dl, dd { margin: 0; }
+h1, h2, h3, p, dl, dd { margin: 0; }
 h1, h2, h3 { line-height: 1.18; font-weight: 650; }
 h1, h2 { letter-spacing: -.035em; }
 h2 { font-size: clamp(1.7rem, 1.24rem + 1.75vw, 2.6rem); text-wrap: balance; }
@@ -102,7 +102,7 @@ a:hover { color: #a5d0ff; }
 .idiomas button:hover { color: var(--text); }
 .idiomas button[aria-pressed="true"] { background: var(--surface-hover); color: #a5d0ff; }
 
-/* Code marks and a real project preview */
+/* Code marks and the terminal motif from the GitHub profile banner */
 .destaque {
   position: relative;
   isolation: isolate;
@@ -177,30 +177,111 @@ a:hover { color: #a5d0ff; }
 .botao--contorno { border-color: #49596a; background: var(--surface); color: var(--text); }
 .botao--contorno:hover { border-color: var(--link); background: var(--surface-hover); color: var(--text); }
 
-.preview { animation: aparecer 530ms ease-out 75ms both; }
-.preview a {
-  display: block;
-  overflow: hidden;
-  border: 1px solid #354456;
-  border-radius: 12px;
-  background: #10161e;
-  box-shadow: 0 20px 64px #02050a9e;
-  color: var(--text);
-  text-decoration: none;
-  transition: border-color var(--motion), transform var(--motion);
+.terminal-arte {
+  position: relative;
+  aspect-ratio: 5 / 3;
+  width: 100%;
+  animation: aparecer 530ms ease-out 75ms both;
 }
-.preview a:hover { border-color: var(--link); transform: translateY(-3px); }
-.preview img { width: 100%; }
-.preview-caption {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 44px;
-  padding: 9px 14px;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-  font: 500 .77rem/1.5 var(--mono);
+.terminal-codigo,
+.terminal-arte::after {
+  position: absolute;
+  color: #34475f;
+  background-repeat: no-repeat;
+}
+.terminal-codigo {
+  inset: 25% auto 23% 3%;
+  width: 41%;
+  background-image:
+    linear-gradient(var(--blue), var(--blue)),
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(var(--blue), var(--blue)),
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(var(--blue), var(--blue)),
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(var(--blue), var(--blue)),
+    linear-gradient(currentColor, currentColor);
+  background-size:
+    48% 4.2%, 25% 4.2%, 39% 4.2%, 34% 4.2%, 56% 4.2%,
+    42% 4.2%, 25% 4.2%, 30% 4.2%, 16% 4.2%, 38% 4.2%;
+  background-position:
+    18% 0, 12% 12%, 65% 12%, 22% 24%, 33% 36%,
+    25% 60%, 19% 72%, 65% 72%, 21% 84%, 28% 96%;
+}
+.terminal-codigo::before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3%;
+  background: repeating-linear-gradient(currentColor 0 4.2%, transparent 4.2% 11.5%);
+  content: "";
+}
+.terminal-arte::after {
+  inset: 70% 1% 9% auto;
+  width: 18%;
+  background-image:
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(var(--blue), var(--blue)),
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(currentColor, currentColor);
+  background-size: 74% 7%, 26% 7%, 55% 7%, 42% 7%;
+  background-position: 0 20%, 0 50%, 100% 50%, 26% 80%;
+  content: "";
+}
+.terminal-orbita {
+  position: absolute;
+  top: 50%;
+  left: 65%;
+  display: grid;
+  place-items: center;
+  width: 54%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #2769bf25, transparent 72%);
+  transform: translate(-50%, -50%);
+}
+.terminal-orbita::before {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #2d4663;
+  border-inline-color: transparent;
+  border-radius: inherit;
+  transform: rotate(26deg);
+  content: "";
+}
+.terminal-simbolo {
+  --prompt-line: clamp(4px, .55vw, 7px);
+  position: relative;
+  width: 69%;
+  aspect-ratio: 1;
+  border: 1px solid #314d6d;
+  border-radius: 50%;
+  background: #0d111752;
+}
+.terminal-simbolo::before,
+.terminal-simbolo::after {
+  position: absolute;
+  color: var(--link);
+  content: "";
+}
+.terminal-simbolo::before {
+  top: 38%;
+  left: 28%;
+  width: 18%;
+  aspect-ratio: 1;
+  border-top: var(--prompt-line) solid;
+  border-right: var(--prompt-line) solid;
+  border-radius: 3px;
+  transform: rotate(45deg);
+}
+.terminal-simbolo::after {
+  top: 62%;
+  left: 53%;
+  width: 23%;
+  height: var(--prompt-line);
+  border-radius: 99px;
+  background: currentColor;
 }
 .seta { color: var(--link); font-weight: 600; }
 @keyframes aparecer { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
@@ -274,10 +355,10 @@ a:hover { color: #a5d0ff; }
   .nav-toggle { grid-column: 2; grid-row: 1; }
   .idiomas { grid-column: 3; grid-row: 1; }
   .destaque-layout, .sobre-layout { grid-template-columns: minmax(0, 1fr); }
-  .destaque-layout { gap: 30px; padding-block: 49px 40px; }
+  .destaque-layout { gap: 24px; padding-block: 49px 32px; }
   .destaque::before { inset: 30% 0 0; }
   .destaque::after { top: 40%; }
-  .preview { max-width: 530px; }
+  .terminal-arte { max-width: 490px; }
   .repos-grid { grid-template-columns: minmax(0, 1fr); gap: 23px; }
 }
 @media (max-width: 500px) {
