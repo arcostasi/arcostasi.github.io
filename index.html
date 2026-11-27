@@ -3,31 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101B2C">
-  <meta name="description" data-i18n-content="meta.description" content="Anderson Costa, embedded software developer at AR2 Labs. Firmware, vehicle networks, and author of Fundamentos de CAN, J1939 e ISOBUS.">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" data-i18n-content="meta.description" content="Anderson Costa’s portfolio of open-source projects, simulators, teaching examples, and experiments in software and electronics.">
   <meta property="og:type" content="profile">
-  <meta property="og:title" data-i18n-content="meta.title" content="Anderson Costa — Embedded software">
-  <meta property="og:description" data-i18n-content="meta.description" content="Anderson Costa, embedded software developer at AR2 Labs. Firmware, vehicle networks, and author of Fundamentos de CAN, J1939 e ISOBUS.">
+  <meta property="og:title" data-i18n-content="meta.title" content="Anderson Costa — Software developer">
+  <meta property="og:description" data-i18n-content="meta.description" content="Anderson Costa’s portfolio of open-source projects, simulators, teaching examples, and experiments in software and electronics.">
   <meta property="og:url" content="https://arcostasi.github.io/">
-  <meta property="og:image" content="https://arcostasi.github.io/assets/capa.webp">
-  <meta property="og:image:alt" data-i18n-content="book.coverAlt" content="Cover of Fundamentos de CAN, J1939 e ISOBUS">
-  <title>Anderson Costa — Embedded software</title>
+  <meta property="og:image" content="https://arcostasi.github.io/assets/avr8js-playground.webp">
+  <meta property="og:image:alt" data-i18n-content="hero.preview" content="Code editor and simulated Arduino Uno circuit in AVR8js Electron Playground">
+  <title>Anderson Costa — Software developer</title>
   <link rel="canonical" href="https://arcostasi.github.io/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="profile.js?v=3" defer></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="profile.js?v=4" defer></script>
 </head>
 <body>
   <a class="pular" href="#inicio" data-i18n="nav.skip">Skip to content</a>
   <header class="topo">
     <nav class="caixa nav" aria-label="Primary navigation" data-i18n-aria="nav.label">
-      <a class="marca" href="#inicio" aria-label="Arcostasi — home" data-i18n-aria="nav.home">arcostasi</a>
+      <a class="marca" href="#inicio" aria-label="Arcostasi — home" data-i18n-aria="nav.home"><span aria-hidden="true">&gt;_</span> arcostasi</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#sobre" data-i18n="nav.about">About</a></li>
         <li><a href="#projetos" data-i18n="nav.projects">Projects</a></li>
-        <li><a href="#livro" data-i18n="nav.book">Book</a></li>
+        <li><a href="#sobre" data-i18n="nav.about">About</a></li>
+        <li><a href="#livro" data-i18n="nav.book">Publication</a></li>
         <li><a href="#contato" data-i18n="nav.contact">Contact</a></li>
       </ul>
       <div class="idiomas" role="group" aria-label="Language" data-i18n-aria="language.label" hidden>
@@ -43,131 +43,171 @@
       <div class="caixa destaque-layout">
         <div class="destaque-texto">
           <h1 id="titulo">Anderson Costa</h1>
-          <p class="cargo" data-i18n="hero.role">Embedded software developer</p>
-          <p class="resumo" data-i18n="hero.summary">I develop firmware and communication systems for agricultural and industrial equipment.</p>
+          <p class="cargo" data-i18n="hero.role">Software developer</p>
+          <p class="resumo" data-i18n="hero.summary">I’ve been developing software since 1997. On GitHub I share simulators, developer tools, and hands-on experiments in electronics and computing.</p>
           <div class="acoes">
-            <a class="botao botao--claro" href="#projetos" data-i18n="hero.projects">View projects</a>
-            <a class="botao botao--contorno" href="#livro" data-i18n="hero.book">Explore the book</a>
+            <a class="botao botao--primario" href="#projetos" data-i18n="hero.projects">Explore projects</a>
+            <a class="botao botao--contorno" href="https://github.com/arcostasi" rel="me">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <svg class="barramento" viewBox="0 0 460 232" aria-hidden="true">
-          <g fill="none" stroke="#3B4A5E">
-            <path d="M12 20H448M12 212H448"/>
-            <path d="M24 20V212M88 20V212M152 20V212M216 20V212M280 20V212M344 20V212M408 20V212" opacity=".45"/>
-          </g>
-          <g fill="none" stroke-width="2">
-            <path d="M12 109H374" stroke="#A9D0F5"/>
-            <path d="M12 125H374" stroke="#4F7FAE"/>
-            <path d="M68 72V109M260 72V109M148 109V160" stroke="#A9D0F5"/>
-            <path d="M104 72V125M296 72V125M184 125V160" stroke="#4F7FAE"/>
-          </g>
-          <g fill="#172941" stroke="#4F7FAE" stroke-width="1.5">
-            <rect x="48" y="39" width="76" height="33" rx="4"/>
-            <rect x="240" y="39" width="76" height="33" rx="4"/>
-            <rect x="128" y="160" width="76" height="33" rx="4"/>
-          </g>
-          <g fill="#A9D0F5">
-            <circle cx="68" cy="109" r="3"/><circle cx="148" cy="109" r="3"/><circle cx="260" cy="109" r="3"/>
-          </g>
-          <g fill="#4F7FAE">
-            <circle cx="104" cy="125" r="3"/><circle cx="184" cy="125" r="3"/><circle cx="296" cy="125" r="3"/>
-          </g>
-          <g class="barramento-rotulos">
-            <text x="386" y="112">CAN_H</text>
-            <text x="386" y="130">CAN_L</text>
-          </g>
-        </svg>
+        <figure class="preview">
+          <a href="https://github.com/arcostasi/avr8js-electron-playground" aria-labelledby="preview-title">
+            <img src="assets/avr8js-playground.webp" width="1440" height="765" decoding="async" alt="Code editor and simulated Arduino Uno circuit in AVR8js Electron Playground" data-i18n-alt="hero.preview">
+            <span class="preview-caption">
+              <span id="preview-title">AVR8js Electron Playground</span>
+              <span class="seta" aria-hidden="true">↗</span>
+            </span>
+          </a>
+        </figure>
       </div>
     </section>
 
-    <section class="secao secao--gelo" id="sobre" aria-labelledby="titulo-sobre">
-      <div class="caixa">
-        <h2 id="titulo-sobre" data-i18n="about.title">About</h2>
-        <p class="introducao" data-i18n="about.summary">I’ve worked in software development since 1997. At AR2 Labs, I work on firmware, electronics, and hardware–software integration.</p>
-        <ul class="areas">
-          <li>
-            <h3 data-i18n="about.firmware">Firmware &amp; embedded systems</h3>
-            <p data-i18n="about.firmwareBody">C/C++, microcontrollers, FreeRTOS, and embedded Linux.</p>
-          </li>
-          <li>
-            <h3 data-i18n="about.networks">Vehicle networks</h3>
-            <p data-i18n="about.networksBody">CAN, SAE J1939, and ISOBUS (ISO 11783), including Virtual Terminal and Task Controller.</p>
-          </li>
-          <li>
-            <h3 data-i18n="about.diagnostics">Integration &amp; diagnostics</h3>
-            <p data-i18n="about.diagnosticsBody">Bus analysis and diagnostics on the bench and on the machine.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="secao secao--papel" id="projetos" aria-labelledby="titulo-projetos">
+    <section class="secao" id="projetos" aria-labelledby="titulo-projetos">
       <div class="caixa">
         <div class="cabecalho-secao">
           <h2 id="titulo-projetos" data-i18n="projects.title">Selected projects</h2>
           <a class="link-texto" href="https://github.com/arcostasi?tab=repositories"><span data-i18n="projects.all">All repositories</span> <span aria-hidden="true">↗</span></a>
         </div>
         <div class="lista-projetos">
-          <article class="projeto">
-            <div>
-              <h3><a href="https://github.com/ar2labs/torquebus">TorqueBus Studio <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="projects.torquebus">A vehicle network workbench for CAN capture, DBC decoding, diagnostics, and simulation.</p>
+          <a class="projeto" href="https://github.com/ar2labs/torquebus" aria-labelledby="projeto-torquebus" aria-describedby="descricao-torquebus">
+            <h3 id="projeto-torquebus">TorqueBus Studio</h3>
+            <span class="seta" aria-hidden="true">↗</span>
+            <p id="descricao-torquebus" data-i18n="projects.torquebus">A vehicle network workbench for CAN capture, DBC decoding, diagnostics, and simulation.</p>
+            <span class="projeto-stack">C++ · Qt · CAN</span>
+          </a>
+          <a class="projeto" href="https://github.com/arcostasi/avr8js-electron-playground" aria-labelledby="projeto-avr" aria-describedby="descricao-avr">
+            <h3 id="projeto-avr">AVR8js Electron Playground</h3>
+            <span class="seta" aria-hidden="true">↗</span>
+            <p id="descricao-avr" data-i18n="projects.avr">An offline Arduino simulator with a visual circuit editor, virtual peripherals, and diagnostics.</p>
+            <span class="projeto-stack">TypeScript · Electron · AVR</span>
+          </a>
+          <a class="projeto" href="https://github.com/arcostasi/6502-labsim" aria-labelledby="projeto-6502" aria-describedby="descricao-6502">
+            <h3 id="projeto-6502">6502 Laboratory Simulator</h3>
+            <span class="seta" aria-hidden="true">↗</span>
+            <p id="descricao-6502" data-i18n="projects.6502">A MOS 6502 simulator with an assembler, live bus visualization, and a test runner.</p>
+            <span class="projeto-stack">MOS 6502 · Assembly</span>
+          </a>
+          <a class="projeto" href="https://github.com/arcostasi/harbour-rust" aria-labelledby="projeto-harbour" aria-describedby="descricao-harbour">
+            <h3 id="projeto-harbour">Harbour Rust</h3>
+            <span class="seta" aria-hidden="true">↗</span>
+            <p id="descricao-harbour" data-i18n="projects.harbour">A compiler written in Rust for CA-Clipper and Harbour compatibility, with a C backend.</p>
+            <span class="projeto-stack">Rust · xBase · C</span>
+          </a>
+        </div>
+
+        <div class="repos">
+          <h2 data-i18n="projects.more">More from GitHub</h2>
+          <div class="repos-grid">
+            <div class="grupo-repos">
+              <h3 data-i18n="projects.learning">Teaching &amp; practice</h3>
+              <ul>
+                <li>
+                  <a href="https://github.com/arcostasi/my-wokwi-projects">Wokwi Projects <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.wokwi">Arduino and Franzininho circuits to run in the browser.</p>
+                </li>
+                <li>
+                  <a href="https://github.com/arcostasi/my-picsimlab-examples">PICSimLab Examples <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.picsim">Practice Assembly and C/C++ with simulated PIC and AVR chips.</p>
+                </li>
+                <li>
+                  <a href="https://github.com/arcostasi/petstore"><span data-i18n="projects.springName">REST APIs with Spring</span> <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.spring">Slides and hands-on exercises from the Matera course.</p>
+                </li>
+              </ul>
             </div>
-            <p class="projeto-stack">C++ · Qt · CAN</p>
-          </article>
-          <article class="projeto">
-            <div>
-              <h3><a href="https://github.com/arcostasi/avr8js-electron-playground">AVR8js Electron Playground <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="projects.avr">An offline Arduino simulator with a visual circuit editor, virtual peripherals, and diagnostics.</p>
+            <div class="grupo-repos">
+              <h3 data-i18n="projects.experiments">Experiments</h3>
+              <ul>
+                <li>
+                  <a href="https://github.com/arcostasi/esp32-javatari-embedded">ESP32 Javatari Embedded <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.javatari">An Atari 2600 emulator built into a CX40 joystick with an ESP32.</p>
+                </li>
+                <li>
+                  <a href="https://github.com/arcostasi/pico-projects">Pico Projects <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.pico">Raspberry Pi Pico projects and experiments in MicroPython.</p>
+                </li>
+                <li>
+                  <a href="https://github.com/arcostasi/bernoulli">Bernoulli <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.bernoulli">A TypeScript exercise that implements Bernoulli’s equation.</p>
+                </li>
+              </ul>
             </div>
-            <p class="projeto-stack">TypeScript · Electron · AVR</p>
-          </article>
-          <article class="projeto">
-            <div>
-              <h3><a href="https://github.com/arcostasi/6502-labsim">6502 Laboratory Simulator <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="projects.6502">A MOS 6502 simulator with an assembler, live bus visualization, and a test runner.</p>
+            <div class="grupo-repos">
+              <h3 data-i18n="projects.tools">Tools &amp; applications</h3>
+              <ul>
+                <li>
+                  <a href="https://github.com/arcostasi/tx02-markdown-editor">TX-02 Markdown Editor <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.tx02">Markdown editing with live A4 preview, math, and diagrams.</p>
+                </li>
+                <li>
+                  <a href="https://github.com/arcostasi/modern-turbocpp">Modern Turbo C++ <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.turbo">A modern C++ take on the classic Turbo C++ terminal IDE.</p>
+                </li>
+                <li>
+                  <a href="https://github.com/arcostasi/clawd-sprite-studio">Clawd Sprite Studio <span aria-hidden="true">↗</span></a>
+                  <p data-i18n="projects.clawd">A browser-based pixel-art editor for creating and exporting stickers.</p>
+                </li>
+              </ul>
             </div>
-            <p class="projeto-stack">MOS 6502 · Assembly</p>
-          </article>
-          <article class="projeto">
-            <div>
-              <h3><a href="https://github.com/arcostasi/harbour-rust">Harbour Rust <span aria-hidden="true">↗</span></a></h3>
-              <p data-i18n="projects.harbour">A compiler written in Rust for CA-Clipper and Harbour compatibility, with a C backend.</p>
-            </div>
-            <p class="projeto-stack" data-i18n="projects.harbourStack">Rust · Compilers · C</p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="secao secao--gelo" id="livro" aria-labelledby="titulo-livro">
+    <section class="secao secao--elevada" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="caixa sobre-layout">
+        <div>
+          <h2 id="titulo-sobre" data-i18n="about.title">About</h2>
+          <p class="introducao" data-i18n="about.summary">At AR2 Labs I work on firmware, electronics, and hardware–software integration for agricultural and industrial automation. My public projects also cover web and desktop applications, compilers, and retrocomputing.</p>
+        </div>
+        <div>
+          <h3 data-i18n="about.stack">Technical stack</h3>
+          <dl class="tecnologias">
+            <div>
+              <dt data-i18n="about.languages">Languages</dt>
+              <dd>C/C++, Rust, JavaScript, TypeScript, Python</dd>
+            </div>
+            <div>
+              <dt data-i18n="about.platforms">Platforms &amp; tools</dt>
+              <dd data-i18n="about.platformList">Embedded Linux, FreeRTOS, Electron, Node.js, Git, and CMake</dd>
+            </div>
+            <div>
+              <dt data-i18n="about.networks">Vehicle networks</dt>
+              <dd data-i18n="about.networkList">CAN, CANopen, SAE J1939, ISOBUS (ISO 11783), and LIN</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="livro" aria-labelledby="titulo-livro">
       <div class="caixa livro-layout">
         <div class="livro-texto">
           <p class="kicker" data-i18n="book.label">Technical book</p>
           <h2 id="titulo-livro" lang="pt-BR">Fundamentos de CAN, J1939 e ISOBUS</h2>
           <p class="introducao" data-i18n="book.summary">A practical guide to the networks that connect tractors and implements, from the CAN physical layer to SAE J1939 and ISOBUS diagnostics.</p>
-          <p class="livro-dados" data-i18n="book.details">22 chapters · 112 exercises · 4 diagnostic case studies</p>
+          <p class="livro-dados" data-i18n="book.details">217 pages · 22 chapters · 112 exercises · 4 diagnostic case studies</p>
           <div class="acoes">
-            <a class="botao botao--marinho" href="https://dobitaocampo.com.br/#amostra" data-i18n="book.sample">Read a free sample</a>
+            <a class="botao botao--contorno" href="https://dobitaocampo.com.br/#amostra" data-i18n="book.sample">Read a free sample</a>
             <a class="link-texto" href="https://dobitaocampo.com.br/"><span data-i18n="book.site">Visit Do Bit ao Campo</span> <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <img class="livro-capa" src="assets/capa.webp" width="720" height="1017" loading="lazy" decoding="async" alt="Cover of Fundamentos de CAN, J1939 e ISOBUS" data-i18n-alt="book.coverAlt">
       </div>
     </section>
-
-    <section class="contato" id="contato" aria-labelledby="titulo-contato">
-      <div class="caixa contato-layout">
-        <div>
-          <h2 id="titulo-contato" data-i18n="contact.title">Contact</h2>
-          <p data-i18n="contact.location">Maringá, Paraná, Brazil</p>
-        </div>
-        <ul class="contato-links">
-          <li><a class="botao botao--claro" href="https://www.linkedin.com/in/arcostasi/" rel="me">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a class="botao botao--contorno" href="https://github.com/arcostasi" rel="me">GitHub <span aria-hidden="true">↗</span></a></li>
-        </ul>
-      </div>
-    </section>
   </main>
+
+  <footer class="contato" id="contato" aria-labelledby="titulo-contato">
+    <div class="caixa contato-layout">
+      <div>
+        <h2 id="titulo-contato" data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.location">Maringá, Paraná, Brazil</p>
+      </div>
+      <ul class="contato-links">
+        <li><a class="botao botao--contorno" href="https://www.linkedin.com/in/arcostasi/" rel="me">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a class="botao botao--contorno" href="https://github.com/arcostasi" rel="me">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>
